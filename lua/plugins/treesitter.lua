@@ -15,7 +15,6 @@ return {
         "vim",
         "lua",
         "vue",
-        "copilot",
         "ninja",
         "rst",
       },
